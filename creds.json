@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ekalgs-donate",
+  "private_key_id": "5a6f6e212018f07f19eb5aa3301d400b214e7945",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCpZKfOU+a/Lpi5\nQp8aUHw0tKIfa6bYxPUfXSyzKY23fl/FR8x1p9svX2XV5JETpmTsaIUAi9/7Anj5\nSKvTFWDUr+Ens5ygJEHNPRhxG2GhKiGTQ+b+8I/V/ehbYkTydmQewqYc+aF537aB\nIryQiWDWIEqEo9pnLvdnKKqvSsiu0Vebj960zwH8aRHcbxR7s+aMeuv9fFdM6frX\nPT9FoFmkHq6MaWEgmOzWQqwtBVB7w9ZQeTPZtIloVpk6aGxSxhMWiQ7jMeD4gUMQ\nTJ1CzJbasqLM2iovAQOulKlcJcRCOpV/HMtawcsPSm6M6DzSI8dhMVVEdSGAWXSV\n/Kd9IDBtAgMBAAECggEAAc03TGZPsIA3n0LNvi+6LCyepzxl/CQpj/hxQrr9hMS0\nSWqwZdWGqxdsw6yD2FtDzuLiIK7TBmv1au2d+fC5qT8oENvtJshz7/9ZiBfdNezt\n0yHmAHLuxCG2GY5vHjkzWHpEAvSGT1H9+5vXb6cbiwXDr2tAk6ooCWZhJhMQgtqb\nfSc6P5ac0yD031eGlm8tTS4FpiFUI/OLvZMVTRGRr//iPuMEsuGpqi67DClOvpvr\nqQjeWFPtROq7a3scODQydL3e69oRLhpJyqhebFmpOcaZ1Kdm4boF4mPSiGqpO/F3\n3JF9OkT3l533a25VZy5S79uDZgkQF4xnRWn6BwKK6QKBgQDeMOICaK5PwiQRa1vQ\nnGo4/5fcxSs/he1TN8rttOGtmYqGtCJdVgyW557Fd8bdUA7Uj5Jo0ikWdSKi335y\nCGWq+Fs1G0fgXDqtgf7JbYwWTkorMPQa0MbZ/XaA8w2jXH38d+nTgQFfQfzJheUP\nGkGeIrS6upaXkSmksXIWN4Ql9QKBgQDDKx1PfasY0Sqfm+mlL+XqwNrVIq6sZ88O\nVdxSUqiKsxOqYBiuYqYNxKBT4RFc3Qz8rkCEQgmYwejgVSGtNLmlnmFkaLQldWwf\ntVv6GyIl9gW8z7CpY/RyIOAeHi3BUQlI1PbWTtAYD0/Bjf7zSnVrTJDyD98K/Rr4\nX2FxEz3dmQKBgQCtxh19NNHfnz8GQKj2Zt7M5VmoWKySafRK+X/EmYtHcqZc49Vc\nmkgOXehXGG53+H0g0Yj4YiWwYrxMFe+Wz+pz5Pmwdz2nw3pA6UKT1xGRAHoRfZ/s\nuQxMwWdFQtKPyW7fXgmKWYLxNXK3Sfjz7t0TCKHAyN2ufOHM5NsNdS3tYQKBgHz2\nXBwLkMOhGbN8dstHseTveq5BOKo3BYJeQ2WKe1PjeVH7mZH+o+fo3+cVErLs7mXT\nhIeqaM6gSeVpXNi0C7IZiK5rw/zABG0BCFVJjkHUFrRgHvM2hsuUdSuTkyRWKKWz\nhiCN8fuVwjFiI73PDQOY0K3Mr7kveldRauils1TxAoGBANmCSUhPW0UdiWDCkyot\nEdY4zaL3dBv1fv6hZ5iKjw5jOAc5NL/Nl8ly6b8d42hM/uNYz6s66oRp+9VnL65n\nQQKbvKjCYGFOZNzkngX3JyLnNLd8zQ+fgeyy89F3zGaRdA37wKlIIFQp67MbmP0s\nFPwH7DfbVmue7oKY8mWFTJuz\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-bkph8@ekalgs-donate.iam.gserviceaccount.com",
+  "client_id": "101480864538229841796",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-bkph8%40ekalgs-donate.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

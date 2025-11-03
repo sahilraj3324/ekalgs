@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+  
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400&display=swap" rel="stylesheet">
+      <style>
+
+          *{
+            font-family: 'Mukta', sans-serif;
+          } 
+          .receipt_image{
+              height: 100vh;
+              width: 100vw;
+              /* position: absolute; */
+          }
+          .outer_div{
+              margin: 0;
+              padding: 0;
+              /* height: 100vh;
+              width: 100vw; */
+          }
+          .donor_name{
+              position: absolute;
+              font-weight: 600;
+              top:77.4rem;
+              left: 38.2rem;
+              font-size:4.4rem;
+          }
+          .contri_type{
+              position: absolute;
+              font-weight: 600;
+              top:87.7rem;
+              left: 40rem;
+              font-size:4.4rem;
+          }
+          .donation_amount{
+              position: absolute;
+              font-weight: 600;
+              top:87.7rem;
+              left: 140rem;
+              font-size:4.4rem;
+          }
+          .bank_ref_no{
+              position: absolute;
+              font-weight: 600;
+              top:64.6rem;
+              left: 155.2rem;
+              font-size:4rem;
+          }
+          .date{
+              position: absolute;
+              font-weight: 600;
+              top:64.6rem;
+              left: 105.4rem;
+              font-size:4rem;
+          }
+          .receipt_no{
+            position: absolute;
+              font-weight: 600;
+              top:64.6rem;
+              left: 25.5rem;
+              font-size:4rem;
+          }
+      </style>
+      <title>Donation INVOICE</title>
+  </head>
+  <body>
+      <div class="donor_name">${name}</div>
+      <div class="contri_type">${contribution_type}</div>
+      <div class="donation_amount">₹ ${amount}</div>
+  
+      <div class="bank_ref_no">${pay_id}</div>
+      <div class="date">${date}</div>
+      <div class="receipt_no">${receipt_no}</div>
+      <div class="outer_div">
+          <img class="receipt_image" src="http:localhost:4000/images/receipt_img.jpg"></img>
+      </div>
+  </body>
+  </html>
